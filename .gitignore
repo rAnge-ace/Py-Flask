@@ -3,6 +3,5 @@ __pycache__/
 *.pyc
 instance/
 *.sqlite3
-*.env
 .DS_Store
 *.egg-info/
